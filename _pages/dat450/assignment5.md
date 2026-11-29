@@ -1,13 +1,13 @@
 ---
 layout: page
-title: 'DAT450/DIT249: Programming Assignment 5: Fine-Tuning with Examples and Preferences: SFT, LoRA, DPO.'
+title: 'DAT450/DIT249: Programming Assignment 5: Fine-Tuning with Examples and Preferences via SFT, LoRA, and DPO.'
 permalink: /courses/dat450/assignment5/
 description:
 nav: false
 nav_order: 4
 ---
 
-# DAT450/DIT249: Programming Assignment 5: Fine-Tuning with Examples and Preferences: SFT, LoRA, DPO.
+# DAT450/DIT249: Programming Assignment 5: Fine-Tuning with Examples and Preferences via SFT, LoRA, and DPO.
 
 Suppose you ask a language model to summarise a school announcement in one sentence. It might give you a good summary, add details that were never in the announcement, or write text in a completely different style. In this assignment, you will see how the model's answers change when you train it to follow instructions.
 
