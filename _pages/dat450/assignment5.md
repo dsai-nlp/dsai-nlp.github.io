@@ -32,7 +32,9 @@ If you changed settings or a stage did not finish, add a short note so we can in
 
 ## Step 0: Preliminaries
 
-The course model and dataset are already on Minerva. The launchers use an Apptainer image so training and inference run with the same Python packages. Build and test the image once from the folder containing `pa5.def`.
+Copy the files in `/data/courses/2025_dat450_dit247/assignments/a5/` into your working directory.
+
+The OLMo model and dataset are already on Minerva. The launchers use an Apptainer image so training and inference run with the same Python packages. Build and test the image once from the folder containing `pa5.def`.
 
 ```bash
 apptainer build pa5.sif pa5.def
