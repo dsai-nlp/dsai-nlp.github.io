@@ -22,7 +22,7 @@ You will compare four versions of the model.
 
 ### Submission
 
-Please submit your work [in Canvas](LINK). **Submission deadline: DATE**.
+Please submit your work [in Canvas](https://canvas.chalmers.se/courses/41332/assignments/142928). **Submission deadline: December 7.**.
 
 - Your completed Python files and the console output from your run.
 - `small_evaluation.json` with your manual scores, `bertscore_evaluation.json`, and `dpo_preferences.json`.
