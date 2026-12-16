@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Project grant funded by the Swedish Research Funded
+title: Project grant funded by the Swedish Research Council
 date: 2026-10-29 09:00:00 +01:00
 inline: false
 related_posts: false
