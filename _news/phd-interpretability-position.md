@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Applications Open – PhD position in LLM interpretability
+date: 2026-12-16 09:00:00 +01:00
 inline: false
 related_posts: false
 ---
